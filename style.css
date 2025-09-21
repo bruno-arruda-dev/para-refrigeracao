@@ -1,0 +1,266 @@
+/* Reset Básico e Configurações Globais */
+:root {
+    --primary-color: #005A9C; /* Azul forte */
+    --secondary-color: #00BFFF; /* Azul claro (ciano) */
+    --dark-color: #333;
+    --light-color: #f4f4f4;
+    --white-color: #fff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: var(--dark-color);
+    background-color: var(--white-color);
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: var(--primary-color);
+}
+
+/* Header */
+header {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: 1rem 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo {
+    font-size: 1.8rem;
+}
+
+header nav ul {
+    display: flex;
+    list-style: none;
+}
+
+header nav ul li a {
+    color: var(--white-color);
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    transition: color 0.3s ease;
+}
+
+header nav ul li a:hover {
+    color: var(--secondary-color);
+}
+
+/* Seção Hero */
+#hero {
+    background: linear-gradient(rgba(0, 90, 156, 0.7), rgba(0, 90, 156, 0.7)), url('https://via.placeholder.com/1920x1080/CCCCCC/FFFFFF?text=Imagem+de+Fundo+-+Ar+Condicionado') no-repeat center center/cover;
+    /* IMAGEM: Substitua a URL acima pela sua imagem de fundo. Ex: url('../images/hero-background.jpg') */
+    color: var(--white-color);
+    min-height: 60vh; /* Usar min-height para evitar que o conteúdo seja cortado */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 2rem 20px; /* Adicionado padding vertical para dar espaço ao botão */
+    margin-top: 70px; /* Altura do header */
+}
+
+#hero h2 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+#hero p {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin-bottom: 2rem;
+}
+
+.cta-button {
+    background-color: var(--secondary-color);
+    color: var(--dark-color);
+    padding: 0.9rem 2.5rem;
+    border-radius: 50px; /* Deixa o botão arredondado (formato de pílula) */
+    text-decoration: none;
+    font-weight: bold;
+    transition: transform 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.cta-button:hover {
+    background-color: #00AADD;
+    transform: translateY(-3px); /* Efeito de "levantar" ao passar o mouse */
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+}
+
+/* Seções Gerais */
+section {
+    padding: 4rem 0;
+}
+
+/* Corrige o padding vertical para seções que também são containers */
+section.container {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+}
+
+/* Serviços */
+#services {
+    background-color: var(--light-color);
+}
+
+.services-grid {
+    display: grid; /* Revertido para grid para melhor responsividade */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+    padding-bottom: 1rem; /* Adiciona espaço abaixo dos cards */
+}
+
+.services-cta {
+    text-align: center;
+    margin-top: 2rem; /* Espaço entre os cards e o novo botão (ajustado) */
+}
+
+.service-card {
+    background: var(--white-color);
+    padding: 1.5rem;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+}
+
+.service-card img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+}
+
+/* Sobre Nós */
+.about-content {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    margin-top: 2rem;
+}
+
+.about-content img {
+    max-width: 40%;
+    border-radius: 10px;
+}
+
+/* Contato */
+#contact {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    text-align: center;
+}
+
+#contact .section-title {
+    color: var(--white-color);
+}
+
+.contact-area {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Alinha os itens pelo topo */
+    gap: 3rem;
+    margin-top: 2.5rem;
+    flex-wrap: wrap;
+}
+
+.contact-buttons {
+    display: flex;
+    flex-direction: column; /* Empilha os botões */
+    gap: 1.5rem;
+}
+
+.contact-qrcode {
+    text-align: center;
+}
+
+.contact-qrcode img {
+    width: 160px;
+    height: 160px;
+    background-color: var(--white-color);
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+
+.contact-qrcode img:hover {
+    transform: scale(1.05);
+}
+
+.contact-qrcode p {
+    margin-top: 0.5rem;
+}
+
+.contact-button {
+    padding: 1rem 2rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: transform 0.3s ease;
+}
+
+.contact-button.whatsapp { background-color: #25D366; color: white; }
+.contact-button.calendar { background-color: #f4f4f4; color: var(--dark-color); }
+
+.contact-button:hover {
+    transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+    background-color: var(--dark-color);
+    color: var(--light-color);
+    text-align: center;
+    padding: 2rem 0;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    header .container { flex-direction: column; }
+    header nav { margin-top: 1rem; }
+    #hero { margin-top: 120px; } /* Ajuste para header maior */
+    #hero h2 { font-size: 2.2rem; }
+    .about-content { flex-direction: column; }
+    .about-content img { max-width: 80%; margin-bottom: 1rem; }
+    .contact-buttons {
+        width: 100%;
+        align-items: stretch;
+    }
+}

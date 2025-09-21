@@ -1,0 +1,10 @@
+ # Arquivos de configuração de editores e IDEs
+ .vscode/
+ .idea/
+
+ # Arquivos gerados pelo sistema operacional
+ .DS_Store
+ Thumbs.db
+
+ # Arquivos de dependências (se usar no futuro)
+ node_modules/
